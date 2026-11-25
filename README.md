@@ -7,12 +7,12 @@ Projeto da A3 (Spring Boot / Usabilidade, Desenvolvimento Web, Mobile e Jogos Di
 
 ## Integrantes
 
-| Nome | Responsabilidade |
+| Nome | RA |
 |------|------------------|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| _Guilherme Souza Dos Santos_ | _172511565_ |
+| _Cauã Dolatto Grinfelder_ | _1725110677_ |
+| _Caio Luan de Camargo_ | _172514862_ |
+| _Maximus Seabra Toledo_ | _1725110650_ |
 
 ## Tecnologias
 
